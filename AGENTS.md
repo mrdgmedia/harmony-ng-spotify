@@ -19,3 +19,11 @@ This package is an offline development workspace for a **HarmonyNG Spotify remot
 3. Run sh test.sh. Add a regression test for changes to playback controls, invalid input, missing or stale artwork, track changes, radio arbitration, or interruption. The suite uses local mocks; a passing run is not a hardware install test.
 4. Report which checks ran and whether they were offline or on physical hardware. Radio transfer time is not the full elapsed time until artwork appears.
 5. Leave hardware, user credentials, real network addresses, and GitHub visibility alone unless explicitly authorized. Never copy a paired-device key, OAuth token, hub backup, live config, or install-specific build into the repository. Keep Spotify separate from HA device controls.
+
+## Offline installer candidate
+
+The `installer/` scripts target tagged disposable directory trees only. Run
+`python3 installer/test_install.py -v` after touching the bundle manifest,
+baseline validation, journal, startup wiring, or rollback. Do not remove the
+bench-only guard or treat the fixture tests as authorization to install on a
+physical Hub or Touch.

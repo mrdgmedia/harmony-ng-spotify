@@ -15,3 +15,6 @@ __pycache__/
 *.key
 *.pem
 .env*
+
+/art-radio/armv5-eabi--uclibc--stable
+/direct-touch
