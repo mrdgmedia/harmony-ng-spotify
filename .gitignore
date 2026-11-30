@@ -1,0 +1,17 @@
+/art-radio/harmony-ng-*/
+/direct-touch/
+/paired-native/source/
+/paired-native/candidate/
+/paired-native/test_native
+/art-radio/test_radio
+/art-radio/test_session
+/spotify-radio-candidate/router-host
+/spotify-radio-candidate/spotify-hub-router
+*.o
+*.so
+*.log
+__pycache__/
+*.pyc
+*.key
+*.pem
+.env*
