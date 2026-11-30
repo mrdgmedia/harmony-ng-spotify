@@ -2,7 +2,9 @@
 
 An independent prototype that brings Spotify playback controls and now-playing artwork to a Logitech Harmony Touch paired with an existing HarmonyNG Hub. The Hub talks directly to Spotify; a PC and Home Assistant are not needed during playback. This is a remote control, not a Spotify audio player. Existing Home Assistant smart-home controls are separate.
 
-**Status:** source preview, not a drop-in plugin or firmware image. Proven on one existing Harmony Hub + Harmony Touch pair. A clean hardware install, cold-boot behavior, additional remote models, and compatibility with newer HarmonyNG versions are not yet certified. No installer or binaries are supplied here.
+**Early test preview.** The prototype worked on one existing HarmonyNG Hub and Harmony Touch pair. Other HarmonyNG versions, remote models, or setups may need changes. The downloadable test ZIP is for **offline testing only**. Do not install it on a physical Hub or Touch: a clean hardware install, Spotify authorization from scratch, cold boot, and rollback have not been verified.
+
+For testers: extract the source ZIP and run `python3 installer/test_install.py -v` from the project directory. It uses disposable folders and needs no Spotify account or Harmony hardware. If you report a problem, include your OS, Python version, and the failing test output. Leave out tokens, pairing keys, and personal configuration.
 
 - [Build and run the offline tests](docs/BUILD.md)
 - [Installation and rollback status](docs/HARDWARE.md)
